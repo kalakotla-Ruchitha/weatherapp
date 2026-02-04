@@ -1,0 +1,19 @@
+.weather-card {
+    background: #1f2933;
+    padding: 25px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 500px;
+}
+
+.forecast-card {
+    background: #111827;
+    border-radius: 12px;
+    padding: 10px;
+    min-height: 180px;
+    text-align: center;
+}
+
+.forecast-card img {
+    width: 50px;
+}
